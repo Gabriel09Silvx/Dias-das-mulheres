@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Dia das Mulheres ❤️</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+
+body{background:#ffffff;color:#333;overflow-x:hidden}
+
+.navbar{position:fixed;top:0;left:0;width:100%;background:white;padding:18px 40px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 4px 20px rgba(0,0,0,0.08);z-index:10}
+
+.logo{font-weight:bold;font-size:20px;color:#ff4fa3}
+
+.nav-links a{text-decoration:none;margin-left:25px;color:#444;font-weight:500;transition:0.3s}
+
+.nav-links a:hover{color:#ff4fa3}
+
+.container{padding-top:140px;min-height:100vh;display:flex;flex-direction:column;align-items:center;text-align:center;padding-left:20px;padding-right:20px}
+
+h1{font-size:4.2rem;color:#ff4fa3;margin-bottom:25px;animation:fade 1.5s ease}
+
+.texto{max-width:850px;font-size:1.6rem;line-height:1.8;margin-bottom:40px;animation:fade 2s ease}
+
+.texto span{color:#ff4fa3;font-weight:bold}
+
+@keyframes fade{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+
+.button{display:inline-block;padding:16px 40px;font-size:18px;border:none;border-radius:40px;background:#ff4fa3;color:white;cursor:pointer;transition:0.3s;box-shadow:0 10px 25px rgba(255,79,163,0.3);text-decoration:none}
+
+.button:hover{transform:scale(1.08);box-shadow:0 15px 35px rgba(255,79,163,0.4)}
+
+.heart{position:fixed;bottom:-50px;font-size:20px;color:#ff7ab8;animation:float 6s linear infinite}
+
+@keyframes float{0%{transform:translateY(0) scale(1);opacity:1}100%{transform:translateY(-110vh) scale(1.5);opacity:0}}
+
+.img-canto{position:fixed;bottom:15px;right:15px;width:150px;animation:flutuar 3s ease-in-out infinite}
+
+@keyframes flutuar{0%{transform:translateY(0)}50%{transform:translateY(-10px)}100%{transform:translateY(0)}}
+
+.decor{position:absolute;width:300px;height:300px;background:#ffd6ea;border-radius:50%;filter:blur(120px);z-index:-1}
+.decor1{top:120px;left:-100px}
+.decor2{bottom:100px;right:-100px}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+<div class="logo">💖 Para Você</div>
+<div class="nav-links">
+<a href="#">Início</a>
+<a href="poema.html">Poema</a>
+</div>
+</div>
+
+<div class="decor decor1"></div>
+<div class="decor decor2"></div>
+
+<div class="container">
+
+<h1>Feliz Dia das Mulheres 🌸</h1>
+
+<p class="texto">
+Hoje é o <span>Dia das Mulheres</span>, mas a verdade é que qualquer dia se torna especial quando você está nele.
+
+Você é incrível, forte, linda e tem um jeito único de iluminar tudo ao seu redor.
+</p>
+
+<a href="poema.html" class="button">Clique aqui ❤️</a>
+
+</div>
+
+<img src="download.jpg" class="img-canto">
+
+<script>
+function criarCoracao(){
+ const heart=document.createElement("div");
+ heart.classList.add("heart");
+ heart.innerHTML="❤";
+ heart.style.left=Math.random()*100+"vw";
+ heart.style.fontSize=(Math.random()*20+10)+"px";
+ document.body.appendChild(heart);
+ setTimeout(()=>{heart.remove();},6000);
+}
+setInterval(criarCoracao,400);
+</script>
+
+</body>
+</html>
